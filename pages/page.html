@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Fun Page</title>
+    <style>
+        body {
+          font-family: 'Segoe UI', sans-serif;
+          background: #f4f4f4;
+          padding: 20px;
+          color: #333;
+        }
+        .card {
+          background: #fff;
+          padding: 20px;
+          border-radius: 12px;
+          box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+          max-width: 600px;
+          margin: 40px auto;
+        }
+        .quote {
+          font-style: italic;
+          color: #555;
+        }
+        .emoji {
+          font-size: 3rem;
+          text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>🌟 Welcome to the Random Page 🌟</h1>
+    <p>Here's something interesting for you:</p>
+
+    <div class="quote">
+        “<span id="quote">Everything you can imagine is real.</span>”
+    </div>
+
+    <div class="emoji">
+        😺 🚀 🍕 🌴 🎨 🧠
+    </div>
+
+    <p>Today's lucky number is: <strong id="lucky-number">42</strong></p>
+</div>
+
+<script>
+    // Random quote generator
+    const quotes = [
+      "Everything you can imagine is real.",
+      "Stay hungry, stay foolish.",
+      "Simplicity is the ultimate sophistication.",
+      "Creativity is intelligence having fun.",
+      "Do one thing every day that scares you.",
+      "The best way to predict the future is to invent it."
+    ];
+    document.getElementById("quote").textContent =
+      quotes[Math.floor(Math.random() * quotes.length)];
+
+    // Random lucky number
+    document.getElementById("lucky-number").textContent =
+      Math.floor(Math.random() * 100);
+</script>
+</body>
+</html>
